@@ -21,6 +21,9 @@
 
 # What could've gone better
 
+- Bachelor: Meilensteine verpflichtend - regelmäßige Mitarbeit
+- Bachelor: Abgabe (Vortrag 1) erstmal intern mit Nachbearbeitung, danach dann erst Vortrag
+
 
 
 # What could we do (differently) next time
